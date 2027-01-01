@@ -27,4 +27,5 @@ def heatmap_check(source_pos,s,b,t):
     plt.imshow(lam_grid,origin='lower',extent=[0, 10, 0, 10])
     plt.show()
 
-heatmap_check(np.array([2, 7, 0]), 1000, 1, 1)
+if __name__ == "__main__":
+    heatmap_check(np.array([5, 5, 0]),1000,1,1)
